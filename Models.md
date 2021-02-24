@@ -34,6 +34,8 @@ deleted = fields.BooleanField(default=False)
 
 `DeletedError` Raised when an amyrose model is marked as deleted.
 
+Deletion in amyrose works differently. Instead of deleting a row off the database and losing it forever, it is recommended to mark a model as deleted instead. This prevents the loss of data while also giving you the ability to filter it out of get requests.
+
 
 ## Account
 
