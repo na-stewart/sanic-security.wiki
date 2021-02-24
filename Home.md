@@ -14,6 +14,8 @@
     <a href="https://github.com/sunset-developer/Amy-Rose/issues">Request Feature</a>
   </p>
 </p>
+<br>
+<br>
 
 Amy Rose is an authentication and authorization library made easy. Specifically designed for use with [Sanic](https://github.com/huge-success/sanic).
 Amy Rose comes packed with features such as:
