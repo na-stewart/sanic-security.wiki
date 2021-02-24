@@ -33,3 +33,5 @@ Amy Rose contains all of your security needs.
 
 This wiki goes into depth about all of the functionality and requirements to allow amyrose to function efficiently.
 
+Contains information not already found in the README.
+
