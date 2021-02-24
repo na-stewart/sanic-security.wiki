@@ -13,6 +13,10 @@
   </p>
 </p>
 
+Tortoise ORM is an easy-to-use asyncio ORM (Object Relational Mapper) inspired by Django.
+
+Tortoise ORM was build with relations in mind and admiration for the excellent and popular Django ORM. It’s engraved in it’s design that you are working not with just tables, you work with relational data.
+
 An understanding of the [tortoise-orm](https://tortoise-orm.readthedocs.io/en/latest/index.html) is absolutely critical for getting the most out of amyrose. This is because this library relies on tortoise for all database interactions. For example:
 
 Any custom behavior such as creating new accounts, updating accounts, is accomplished using the orm:
@@ -50,8 +54,3 @@ async def on_profile_delete(request):
     })
     return response
 ```
-
-
-Tortoise ORM is an easy-to-use asyncio ORM (Object Relational Mapper) inspired by Django.
-
-Tortoise ORM was build with relations in mind and admiration for the excellent and popular Django ORM. It’s engraved in it’s design that you are working not with just tables, you work with relational data.
