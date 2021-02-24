@@ -15,9 +15,6 @@
 <br>
 <br>
 
-In order to implement custom behaviors, understanding the models used in amyrose are essential.
-<br>
-
 ## BaseModel
 
 The basemodel is what all other amyrose models derive from.
