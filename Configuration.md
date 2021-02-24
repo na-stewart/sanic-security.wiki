@@ -15,7 +15,7 @@
 <br>
 <br>
 
-Configuring amyrose is mentioned in the README, however in this page we will get into more in depth detail.
+Configuring amyrose is mentioned in the README, but this page will contain more in depth information on the configuration process and what each field means.
 
 First you have to create a rose.ini file, and you may populate it with example data:
 
@@ -46,5 +46,15 @@ password=wfrfouwiurhwlnj
 tls=true
 start_tls=false
 ```
+
+### ROSE
+
+`secret` is a key used to encrypt and decrypt session tokens, this value must be changed or you will be in danger of an account breach.
+
+`captcha_fonts` is a list of paths to font files. This field can be deleted from the configuration if you plan on using the default captcha. Using the default font is not recommended as it is difficult to read even for humans. In the example data, raleway.regular.ttf is in the project root. However if it were in lets say in the resources directory, the path may look like resources/captcha/raleway.regular.ttf. You can seperate the font file paths via a comma.
+
+### TORTOISE
+
+
 
 
