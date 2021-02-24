@@ -12,6 +12,8 @@ Amy Rose comes packed with features such as:
 
 ## Table of contents
 
+- Requirements
+
 
 
  
