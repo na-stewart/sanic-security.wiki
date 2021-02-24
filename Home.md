@@ -31,3 +31,4 @@ Amy Rose comes packed with features such as:
 Amy Rose contains all of your security needs.
 
 This wiki goes into depth about all of the functionality and requirements to allow amyrose to function efficiently.
+
