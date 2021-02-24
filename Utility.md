@@ -23,7 +23,7 @@
 
 `text_verification_code(account_phone, verification_code)` Sends verification code to an account's phone number.
 
-`email_verification_code(account_email, verification_code)` Emails verification code to an account's phone number.
+`email_verification_code(account_email, verification_code)` Emails verification code to an account's email address.
 
 `random_str(length)` Generated random string.
 
