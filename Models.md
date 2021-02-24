@@ -15,6 +15,15 @@
 <br>
 <br>
 
+## ErrorFactory
+
+Easily raise or retrieve errors based off of variable values.
+
+In order to check for errors in a amyrose model, initialize an error factory like such:
+
+`Model.ErrorFactory(model)`
+
+
 ## BaseModel
 
 The basemodel is what all other amyrose models derive from.
