@@ -56,6 +56,9 @@ password = fields.BinaryField()
 disabled = fields.BooleanField(default=False)
 verified = fields.BooleanField(default=False)
 ```
+
+`get_client(request)` Retrieves client account.
+
 `AccountError` Base account error that all account error's derive from.
 
 `AccountExistError` Raised when an account in database with email already exists.
