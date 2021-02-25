@@ -29,7 +29,7 @@ Any custom behavior such as creating and updating accounts is accomplished using
 @requires_role('Admin')
 async def on_account_post(request):
     form = request.form
-    account = await Account().create(email=form.get('email'), username=form.get('username'),
+    account = await Account.create(email=form.get('email'), username=form.get('username'),
                                      disabled=form.get('disabled'), verified=True,
                                      password=hash_password(form.get('password')))
     response = json('Account successfully created!', {
@@ -47,7 +47,7 @@ async def on_account_post(request):
 @app.delete('/api/profile')
 @requires_authentication()
 async def on_profile_delete(request):
-    client = await Account().get_client(request)
+    client = await Account.get_client(request)
     client.deleted = True
     await client.save(update_fields=['deleted'])
     response = json('Account deleted!', {
