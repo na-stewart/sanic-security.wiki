@@ -83,7 +83,7 @@ ip = fields.CharField(max_length=16)
 
 `cookie_name()` The name of the cookie that stores the session's jwt.
 
-`encode(response, secure, same_site)` Transforms session into jwt and then is stored in a cookie. 
+`encode(response, secure=True, same_site='lax')` Transforms session into jwt and then is stored in a cookie. 
 
 `decode(request)` Decodes JWT token in cookie and transforms into session.
 
