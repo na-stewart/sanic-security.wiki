@@ -36,7 +36,7 @@ date_created = fields.DatetimeField(auto_now_add=True)
 date_updated = fields.DatetimeField(auto_now=True)
 deleted = fields.BooleanField(default=False)
 ```
-`get_client(request)` Retrieves a dict that can be easily serialized into a json.
+`json()` Retrieves a dict that can be easily serialized into a json.
 
 `RoseError` Base error that all amyrose custom error's derive from.
 
