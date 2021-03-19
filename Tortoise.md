@@ -22,7 +22,7 @@ Tortoise ORM was build with relations in mind and admiration for the excellent a
 
 An understanding of the [tortoise-orm](https://tortoise-orm.readthedocs.io/en/latest/index.html) is absolutely critical for getting the most out of amyrose. This is because this library relies on tortoise for all database interactions. For example:
 
-Any custom behavior such as creating and updating accounts is accomplished using the orm. Below are some examples.
+Any custom behavior such as creating and updating accounts is accomplished using the orm. Below are some examples of using amyrose with Tortoise.
 
 Account Endpoints:
 
