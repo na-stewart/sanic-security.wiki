@@ -24,36 +24,36 @@ An understanding of the [tortoise-orm](https://tortoise-orm.readthedocs.io/en/la
 
 Any custom behavior such as creating and updating accounts is accomplished using the orm.
 
+Account Endpoints:
+
 ```python
+@app.get('/api/account')
+@requires_authentication()
+async def on_account_get(request):
+    accounts = [account.json() for account in await Account.filter(deleted=False).all()]
+    response = json('Accounts retrieved!', accounts)
+    return response
+
+
 @app.post('/api/account')
-@requires_role('Admin')
+@requires_authentication()
 async def on_account_post(request):
     form = request.form
     account = await Account.create(email=form.get('email'), username=form.get('username'),
-                                     disabled=form.get('disabled'), verified=True,
-                                     password=hash_password(form.get('password')))
-    response = json('Account successfully created!', {
-        'uid': str(account.uid),
-        'date-created': datetime_to_str(account.date_created),
-        'date-updated': datetime_to_str(account.date_updated),
-        'email': account.email,
-        'username': account.username,
-        'disabled': account.disabled
-    })
+                                   disabled=form_to_bool(form.get('disabled')), verified=True,
+                                   password=hash_password(form.get('password')))
+    response = json('Account successfully created!', account.json())
     return response
+
+
+@app.put('/api/account')
+@requires_authentication()
+async def on_account_put(request):
+    form = request.form
+    account = await Account.filter(uid=form.get('uid')).first()
+    await update_account(account, form)
+    response = json('Account successfully updated!', account.json())
+    return response
+
 ```
 
-```python
-@app.delete('/api/profile')
-@requires_authentication()
-async def on_profile_delete(request):
-    client = await Account.get_client(request)
-    client.deleted = True
-    await client.save(update_fields=['deleted'])
-    response = json('Account deleted!', {
-        'uid': str(client.uid),
-        'email': client.email,
-        'username': client.username,
-    })
-    return response
-```
