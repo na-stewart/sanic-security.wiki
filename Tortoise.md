@@ -55,5 +55,12 @@ async def on_account_put(request):
     response = json('Account successfully updated!', account.json())
     return response
 
+@app.get('/api/account/donations')
+async def on_account_donations_get(request):
+    account = await Account.get_client(request)
+    donations = [donation.json() for donation in await Donation.filter(parent_uid=account.uid, deleted=False)]
+    response = json('Donations retrieved!', donations)
+    return response
+
 ```
 
